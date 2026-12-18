@@ -1,0 +1,1049 @@
+{
+  "title": "AWS Certified Cloud Practitioner (CLF-C02) Practice Question Bank — Version 0.2",
+  "total_questions": 72,
+  "format_notes": "Questions are labelled multiple_choice (one correct answer) or multiple_response (two or more correct answers). Multiple-choice items have four options; multiple-response items have five options. The answer field is a string for multiple_choice and an array of strings for multiple_response. This is a study question bank, not a validated replica of the live exam.",
+  "domains": {
+    "1": "Cloud Concepts",
+    "2": "Security and Compliance",
+    "3": "Cloud Technology and Services",
+    "4": "Billing, Pricing, and Support"
+  },
+  "questions": [
+    {
+      "id": 1,
+      "domain": 1,
+      "question": "Which benefit of AWS allows resources to automatically increase or decrease based on demand?",
+      "options": {
+        "A": "Elasticity",
+        "B": "Durability",
+        "C": "Compliance",
+        "D": "Latency"
+      },
+      "answer": "A",
+      "explanation": "Elasticity is the ability to scale resources up and down with demand.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 2,
+      "domain": 2,
+      "question": "Under the AWS Shared Responsibility Model, which task is the customer's responsibility for an Amazon EC2 instance?",
+      "options": {
+        "A": "Physical security of the data center",
+        "B": "Patching the guest operating system",
+        "C": "Maintaining the host hardware",
+        "D": "Replacing failed network cables"
+      },
+      "answer": "B",
+      "explanation": "Customers manage the guest OS; AWS manages hardware and facilities.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 3,
+      "domain": 1,
+      "question": "Which of the following is NOT a pillar of the AWS Well-Architected Framework?",
+      "options": {
+        "A": "Operational Excellence",
+        "B": "Security",
+        "C": "Reliability",
+        "D": "Vertical Scaling"
+      },
+      "answer": "D",
+      "explanation": "Vertical Scaling is not a pillar. The pillars are Operational Excellence, Security, Reliability, Performance Efficiency, Cost Optimization, and Sustainability.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 4,
+      "domain": 1,
+      "question": "Moving to the AWS Cloud typically shifts a company's spending from which model to which model?",
+      "options": {
+        "A": "Variable expenses to capital expenses",
+        "B": "Operating expenses to fixed contracts",
+        "C": "Capital expenses to variable (operating) expenses",
+        "D": "Capital expenses to depreciation expenses"
+      },
+      "answer": "C",
+      "explanation": "Cloud replaces upfront capital expense with pay-as-you-go variable expense.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 5,
+      "domain": 1,
+      "question": "What is an AWS Region?",
+      "options": {
+        "A": "A single data center",
+        "B": "A physical geographic location containing multiple Availability Zones",
+        "C": "A content delivery cache location",
+        "D": "A virtual private network"
+      },
+      "answer": "B",
+      "explanation": "A Region is a geographic area made up of multiple isolated Availability Zones.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 6,
+      "domain": 1,
+      "question": "What is an Availability Zone (AZ)?",
+      "options": {
+        "A": "One or more discrete data centers with redundant power and networking within a Region",
+        "B": "A group of AWS Regions",
+        "C": "A caching location for CloudFront",
+        "D": "A billing grouping of accounts"
+      },
+      "answer": "A",
+      "explanation": "AZs are isolated locations within a Region, each made of one or more data centers.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 7,
+      "domain": 1,
+      "question": "Which approach provides high availability for an application on AWS?",
+      "options": {
+        "A": "Running all resources in a single Availability Zone",
+        "B": "Running resources in a single, larger instance",
+        "C": "Deploying resources across multiple Availability Zones",
+        "D": "Storing backups on the same server"
+      },
+      "answer": "C",
+      "explanation": "Using multiple AZs protects against the failure of a single AZ.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 8,
+      "domain": 1,
+      "question": "Which AWS service uses edge locations to deliver content to users with low latency?",
+      "options": {
+        "A": "Amazon CloudFront",
+        "B": "Amazon RDS",
+        "C": "AWS Config",
+        "D": "Amazon EBS"
+      },
+      "answer": "A",
+      "explanation": "CloudFront is a content delivery network that caches content at edge locations.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 9,
+      "domain": 1,
+      "question": "How do economies of scale benefit AWS customers?",
+      "options": {
+        "A": "They guarantee free usage",
+        "B": "They remove the need for security",
+        "C": "They allow AWS to offer lower pay-as-you-go prices",
+        "D": "They require long-term contracts"
+      },
+      "answer": "C",
+      "explanation": "AWS aggregates usage from many customers, achieving lower costs that are passed on.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 10,
+      "domain": 1,
+      "question": "A company wants to launch new infrastructure in minutes instead of weeks. Which cloud benefit does this describe?",
+      "options": {
+        "A": "Agility",
+        "B": "Data sovereignty",
+        "C": "Fixed capacity",
+        "D": "Hardware ownership"
+      },
+      "answer": "A",
+      "explanation": "Agility is the ability to provision resources quickly and experiment faster.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 11,
+      "domain": 1,
+      "question": "What is the purpose of the AWS Cloud Adoption Framework (AWS CAF)?",
+      "options": {
+        "A": "To monitor application performance",
+        "B": "To encrypt data at rest",
+        "C": "To bill customers monthly",
+        "D": "To provide guidance that helps organizations plan and manage their cloud adoption"
+      },
+      "answer": "D",
+      "explanation": "AWS CAF offers best practices and perspectives for cloud transformation.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 12,
+      "domain": 1,
+      "question": "Which cloud deployment model combines on-premises infrastructure with cloud resources?",
+      "options": {
+        "A": "Public cloud",
+        "B": "Hybrid",
+        "C": "Private data center only",
+        "D": "Edge only"
+      },
+      "answer": "B",
+      "explanation": "Hybrid deployments connect on-premises and cloud environments.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 13,
+      "domain": 1,
+      "question": "Which Well-Architected pillar focuses on running workloads effectively and continually improving processes?",
+      "options": {
+        "A": "Reliability",
+        "B": "Cost Optimization",
+        "C": "Operational Excellence",
+        "D": "Sustainability"
+      },
+      "answer": "C",
+      "explanation": "Operational Excellence covers running and monitoring systems and improving processes.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 14,
+      "domain": 1,
+      "question": "What does the pay-as-you-go pricing model mean?",
+      "options": {
+        "A": "Customers pay for a fixed yearly license",
+        "B": "Customers pay only for the resources they consume",
+        "C": "Customers pay in advance for three years",
+        "D": "Customers pay only for support"
+      },
+      "answer": "B",
+      "explanation": "Pay-as-you-go charges based on actual usage.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 15,
+      "domain": 1,
+      "question": "Which AWS tool helps review workloads against Well-Architected best practices?",
+      "options": {
+        "A": "AWS Well-Architected Tool",
+        "B": "AWS Snowball",
+        "C": "Amazon Route 53",
+        "D": "AWS Artifact"
+      },
+      "answer": "A",
+      "explanation": "The AWS Well-Architected Tool guides workload reviews against the framework.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 16,
+      "domain": 1,
+      "question": "In cloud migration, what does 'rehost' (lift and shift) mean?",
+      "options": {
+        "A": "Rewriting the application from scratch",
+        "B": "Retiring the application",
+        "C": "Replacing the application with SaaS",
+        "D": "Moving the application to the cloud with minimal changes"
+      },
+      "answer": "D",
+      "explanation": "Rehosting moves applications as-is to the cloud.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 17,
+      "domain": 2,
+      "question": "Which TWO practices are recommended for protecting the AWS account root user? (Select TWO.)",
+      "options": {
+        "A": "Share the root user credentials with trusted administrators",
+        "B": "Create long-term root access keys for automation",
+        "C": "Enable multi-factor authentication (MFA) for the root user",
+        "D": "Avoid using the root user for everyday tasks",
+        "E": "Use the root user for routine administration because it has full permissions"
+      },
+      "answer": [
+        "C",
+        "D"
+      ],
+      "explanation": "Protect the root user with MFA and reserve it for tasks that specifically require root-user credentials. Use appropriately permissioned IAM identities or roles for routine work.",
+      "type": "multiple_response"
+    },
+    {
+      "id": 18,
+      "domain": 2,
+      "question": "Which IAM feature provides temporary permissions that applications or AWS services can assume?",
+      "options": {
+        "A": "IAM group",
+        "B": "IAM role",
+        "C": "Root user",
+        "D": "IAM password policy"
+      },
+      "answer": "B",
+      "explanation": "IAM roles grant temporary credentials to entities that assume them.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 19,
+      "domain": 2,
+      "question": "What does the principle of least privilege mean?",
+      "options": {
+        "A": "Granting only the permissions required to perform a task",
+        "B": "Granting all users administrator access",
+        "C": "Sharing one account among all users",
+        "D": "Disabling all permissions by default forever"
+      },
+      "answer": "A",
+      "explanation": "Least privilege limits permissions to the minimum needed.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 20,
+      "domain": 2,
+      "question": "Which AWS service provides managed protection against DDoS attacks?",
+      "options": {
+        "A": "AWS Config",
+        "B": "AWS Artifact",
+        "C": "AWS Shield",
+        "D": "AWS CloudFormation"
+      },
+      "answer": "C",
+      "explanation": "AWS Shield protects applications from DDoS attacks.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 21,
+      "domain": 2,
+      "question": "Which service helps protect web applications from common exploits such as SQL injection and cross-site scripting?",
+      "options": {
+        "A": "Amazon Macie",
+        "B": "AWS WAF",
+        "C": "AWS KMS",
+        "D": "Amazon S3"
+      },
+      "answer": "B",
+      "explanation": "AWS WAF is a web application firewall.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 22,
+      "domain": 2,
+      "question": "Which service uses threat intelligence and analyzes logs to detect malicious activity in an AWS account?",
+      "options": {
+        "A": "Amazon GuardDuty",
+        "B": "Amazon SQS",
+        "C": "AWS Direct Connect",
+        "D": "Amazon Lightsail"
+      },
+      "answer": "A",
+      "explanation": "GuardDuty is an intelligent threat detection service.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 23,
+      "domain": 2,
+      "question": "Which service automatically scans EC2 instances, container images, and Lambda functions for software vulnerabilities?",
+      "options": {
+        "A": "AWS Shield",
+        "B": "Amazon Route 53",
+        "C": "Amazon CloudWatch",
+        "D": "Amazon Inspector"
+      },
+      "answer": "D",
+      "explanation": "Amazon Inspector performs automated vulnerability management.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 24,
+      "domain": 2,
+      "question": "Where can a customer download AWS compliance reports such as SOC and ISO reports?",
+      "options": {
+        "A": "AWS Trusted Advisor",
+        "B": "AWS Budgets",
+        "C": "AWS Artifact",
+        "D": "AWS Snowball"
+      },
+      "answer": "C",
+      "explanation": "AWS Artifact provides on-demand access to compliance reports and agreements.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 25,
+      "domain": 2,
+      "question": "Which service is used to create and manage encryption keys?",
+      "options": {
+        "A": "AWS Key Management Service (AWS KMS)",
+        "B": "Amazon SNS",
+        "C": "AWS Fargate",
+        "D": "Amazon EFS"
+      },
+      "answer": "A",
+      "explanation": "AWS KMS creates and controls cryptographic keys.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 26,
+      "domain": 2,
+      "question": "Which service records API calls and user activity in an AWS account for auditing?",
+      "options": {
+        "A": "Amazon CloudFront",
+        "B": "AWS CloudTrail",
+        "C": "Amazon Redshift",
+        "D": "AWS Lambda"
+      },
+      "answer": "B",
+      "explanation": "CloudTrail logs account activity and API calls.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 27,
+      "domain": 2,
+      "question": "Which statement describes a security group in Amazon VPC?",
+      "options": {
+        "A": "A stateless firewall at the subnet level",
+        "B": "A tool for encrypting S3 objects",
+        "C": "A stateful virtual firewall at the instance level",
+        "D": "A service for managing user passwords"
+      },
+      "answer": "C",
+      "explanation": "Security groups are stateful and act at the instance (network interface) level.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 28,
+      "domain": 2,
+      "question": "Which statement describes a network ACL (NACL)?",
+      "options": {
+        "A": "A stateful firewall at the instance level",
+        "B": "A stateless firewall at the subnet level",
+        "C": "A DNS service",
+        "D": "A content delivery network"
+      },
+      "answer": "B",
+      "explanation": "Network ACLs are stateless and apply at the subnet level.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 29,
+      "domain": 2,
+      "question": "Which service securely stores and can automatically rotate database credentials and API keys?",
+      "options": {
+        "A": "AWS Secrets Manager",
+        "B": "Amazon CloudFront",
+        "C": "AWS Cost Explorer",
+        "D": "Amazon SQS"
+      },
+      "answer": "A",
+      "explanation": "AWS Secrets Manager manages and rotates secrets.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 30,
+      "domain": 2,
+      "question": "Which service uses machine learning to discover sensitive data such as PII in Amazon S3?",
+      "options": {
+        "A": "AWS Shield",
+        "B": "Amazon Inspector",
+        "C": "Amazon Route 53",
+        "D": "Amazon Macie"
+      },
+      "answer": "D",
+      "explanation": "Amazon Macie discovers and protects sensitive data in S3.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 31,
+      "domain": 2,
+      "question": "Which service provides single sign-on (SSO) access across multiple AWS accounts and applications?",
+      "options": {
+        "A": "Amazon EBS",
+        "B": "AWS Snowball",
+        "C": "AWS IAM Identity Center",
+        "D": "Amazon Athena"
+      },
+      "answer": "C",
+      "explanation": "IAM Identity Center centralizes workforce SSO access.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 32,
+      "domain": 2,
+      "question": "Which AWS feature lets an organization centrally apply permission guardrails across multiple accounts?",
+      "options": {
+        "A": "Amazon Inspector findings",
+        "B": "Service control policies (SCPs) in AWS Organizations",
+        "C": "Amazon EC2 key pairs",
+        "D": "AWS Budgets alerts"
+      },
+      "answer": "B",
+      "explanation": "SCPs in AWS Organizations set maximum permissions for member accounts.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 33,
+      "domain": 2,
+      "question": "Which service records resource configurations and evaluates them against desired rules for compliance?",
+      "options": {
+        "A": "AWS Config",
+        "B": "Amazon SNS",
+        "C": "Amazon CloudFront",
+        "D": "AWS Direct Connect"
+      },
+      "answer": "A",
+      "explanation": "AWS Config tracks configuration changes and evaluates compliance.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 34,
+      "domain": 2,
+      "question": "For an Amazon S3 workload, which TWO activities are customer responsibilities under the Shared Responsibility Model? (Select TWO.)",
+      "options": {
+        "A": "Configuring bucket access permissions",
+        "B": "Choosing and configuring data-encryption settings",
+        "C": "Maintaining the physical storage devices",
+        "D": "Securing the AWS data-centre buildings",
+        "E": "Patching the operating system that runs the S3 service"
+      },
+      "answer": [
+        "A",
+        "B"
+      ],
+      "explanation": "AWS manages the underlying S3 service infrastructure. Customers remain responsible for their data, access configuration, and applicable encryption choices.",
+      "type": "multiple_response"
+    },
+    {
+      "id": 35,
+      "domain": 2,
+      "question": "Which service provisions and manages SSL/TLS certificates for use with AWS services?",
+      "options": {
+        "A": "AWS Shield",
+        "B": "Amazon Macie",
+        "C": "AWS Certificate Manager (ACM)",
+        "D": "AWS Snowball"
+      },
+      "answer": "C",
+      "explanation": "ACM provisions, manages, and deploys SSL/TLS certificates.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 36,
+      "domain": 3,
+      "question": "Which service provides resizable virtual servers in the cloud?",
+      "options": {
+        "A": "Amazon S3",
+        "B": "Amazon EC2",
+        "C": "Amazon SNS",
+        "D": "AWS IAM"
+      },
+      "answer": "B",
+      "explanation": "Amazon EC2 provides scalable virtual machine capacity.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 37,
+      "domain": 3,
+      "question": "A developer needs to run event-driven code in response to requests without provisioning or managing servers. Which AWS service is designed for this use case?",
+      "options": {
+        "A": "Amazon EC2",
+        "B": "AWS Lambda",
+        "C": "AWS Elastic Beanstalk",
+        "D": "Amazon ECS on Amazon EC2"
+      },
+      "answer": "B",
+      "explanation": "AWS Lambda runs code in response to events without requiring the customer to provision or manage the underlying servers. EC2 requires instance management; Elastic Beanstalk manages application deployment but still uses provisioned compute; ECS on EC2 requires management of the EC2 capacity.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 38,
+      "domain": 3,
+      "question": "Which service provides scalable object storage?",
+      "options": {
+        "A": "Amazon EBS",
+        "B": "Amazon RDS",
+        "C": "Amazon S3",
+        "D": "Amazon Redshift"
+      },
+      "answer": "C",
+      "explanation": "Amazon S3 is object storage.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 39,
+      "domain": 3,
+      "question": "Which service provides block storage volumes for use with Amazon EC2 instances?",
+      "options": {
+        "A": "Amazon S3 Glacier",
+        "B": "Amazon CloudFront",
+        "C": "Amazon Route 53",
+        "D": "Amazon EBS"
+      },
+      "answer": "D",
+      "explanation": "Amazon EBS provides persistent block storage for EC2.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 40,
+      "domain": 3,
+      "question": "Which service provides a managed, shared file system that can be mounted by multiple Linux instances at the same time?",
+      "options": {
+        "A": "Amazon EFS",
+        "B": "Amazon EBS",
+        "C": "AWS Lambda",
+        "D": "Amazon SQS"
+      },
+      "answer": "A",
+      "explanation": "Amazon EFS is a managed NFS file system for shared access.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 41,
+      "domain": 3,
+      "question": "Which storage option is designed for low-cost, long-term archival of data?",
+      "options": {
+        "A": "Amazon EC2 instance store",
+        "B": "Amazon S3 Glacier storage classes",
+        "C": "Amazon ElastiCache",
+        "D": "Amazon EBS Provisioned IOPS"
+      },
+      "answer": "B",
+      "explanation": "S3 Glacier storage classes are designed for archival.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 42,
+      "domain": 3,
+      "question": "Which service is a managed relational database service supporting engines such as MySQL and PostgreSQL?",
+      "options": {
+        "A": "Amazon DynamoDB",
+        "B": "Amazon S3",
+        "C": "Amazon RDS",
+        "D": "Amazon SNS"
+      },
+      "answer": "C",
+      "explanation": "Amazon RDS manages relational databases.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 43,
+      "domain": 3,
+      "question": "Which service is a fully managed, serverless NoSQL key-value and document database?",
+      "options": {
+        "A": "Amazon RDS",
+        "B": "Amazon Redshift",
+        "C": "Amazon EBS",
+        "D": "Amazon DynamoDB"
+      },
+      "answer": "D",
+      "explanation": "DynamoDB is a managed NoSQL database.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 44,
+      "domain": 3,
+      "question": "Which service is a managed data warehouse for large-scale analytics?",
+      "options": {
+        "A": "Amazon Redshift",
+        "B": "Amazon DynamoDB",
+        "C": "Amazon SQS",
+        "D": "AWS Shield"
+      },
+      "answer": "A",
+      "explanation": "Amazon Redshift is a data warehouse service.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 45,
+      "domain": 3,
+      "question": "Which service lets you provision a logically isolated virtual network in the AWS Cloud?",
+      "options": {
+        "A": "Amazon CloudFront",
+        "B": "Amazon Route 53",
+        "C": "Amazon Virtual Private Cloud (Amazon VPC)",
+        "D": "AWS Lambda"
+      },
+      "answer": "C",
+      "explanation": "Amazon VPC provides an isolated virtual network.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 46,
+      "domain": 3,
+      "question": "Which service is a highly available and scalable Domain Name System (DNS) web service?",
+      "options": {
+        "A": "Amazon CloudFront",
+        "B": "Amazon Route 53",
+        "C": "AWS Direct Connect",
+        "D": "Amazon VPC"
+      },
+      "answer": "B",
+      "explanation": "Route 53 is AWS's DNS service.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 47,
+      "domain": 3,
+      "question": "Which service is a content delivery network (CDN) that caches content close to users?",
+      "options": {
+        "A": "Amazon CloudFront",
+        "B": "Amazon EBS",
+        "C": "AWS Config",
+        "D": "Amazon RDS"
+      },
+      "answer": "A",
+      "explanation": "CloudFront is AWS's CDN.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 48,
+      "domain": 3,
+      "question": "Which service automatically distributes incoming application traffic across multiple targets such as EC2 instances?",
+      "options": {
+        "A": "Amazon SNS",
+        "B": "AWS CloudTrail",
+        "C": "AWS Artifact",
+        "D": "Elastic Load Balancing"
+      },
+      "answer": "D",
+      "explanation": "Elastic Load Balancing distributes traffic across targets.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 49,
+      "domain": 3,
+      "question": "Which service automatically adds or removes EC2 instances based on demand or a schedule?",
+      "options": {
+        "A": "AWS Shield",
+        "B": "Amazon EC2 Auto Scaling",
+        "C": "Amazon S3",
+        "D": "AWS KMS"
+      },
+      "answer": "B",
+      "explanation": "EC2 Auto Scaling adjusts the number of instances.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 50,
+      "domain": 3,
+      "question": "Which TWO capabilities are provided by Amazon CloudWatch? (Select TWO.)",
+      "options": {
+        "A": "Collecting and viewing metrics from AWS resources",
+        "B": "Collecting and viewing application and service logs",
+        "C": "Recording account API activity for audit purposes",
+        "D": "Evaluating resource configurations against compliance rules",
+        "E": "Providing on-demand access to AWS compliance reports"
+      },
+      "answer": [
+        "A",
+        "B"
+      ],
+      "explanation": "CloudWatch collects and presents metrics and logs and can create alarms. CloudTrail records API activity, AWS Config evaluates resource configurations, and AWS Artifact provides compliance documents.",
+      "type": "multiple_response"
+    },
+    {
+      "id": 51,
+      "domain": 3,
+      "question": "Which service allows infrastructure to be defined and provisioned using code templates (infrastructure as code)?",
+      "options": {
+        "A": "AWS CloudFormation",
+        "B": "Amazon Route 53",
+        "C": "Amazon GuardDuty",
+        "D": "AWS Snowball"
+      },
+      "answer": "A",
+      "explanation": "CloudFormation provisions resources from templates.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 52,
+      "domain": 3,
+      "question": "Which service is a pub/sub messaging service used to send notifications to subscribers?",
+      "options": {
+        "A": "Amazon SQS",
+        "B": "Amazon SNS",
+        "C": "Amazon EBS",
+        "D": "Amazon Redshift"
+      },
+      "answer": "B",
+      "explanation": "Amazon SNS is a publish/subscribe notification service.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 53,
+      "domain": 3,
+      "question": "Which service is a managed message queue that helps decouple application components?",
+      "options": {
+        "A": "Amazon CloudFront",
+        "B": "Amazon Macie",
+        "C": "Amazon SQS",
+        "D": "AWS Shield"
+      },
+      "answer": "C",
+      "explanation": "Amazon SQS is a managed message queuing service.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 54,
+      "domain": 3,
+      "question": "Which service provides a dedicated private network connection from an on-premises data center to AWS?",
+      "options": {
+        "A": "Amazon Route 53",
+        "B": "AWS WAF",
+        "C": "Amazon CloudFront",
+        "D": "AWS Direct Connect"
+      },
+      "answer": "D",
+      "explanation": "AWS Direct Connect establishes a dedicated network connection to AWS.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 55,
+      "domain": 3,
+      "question": "Which service lets developers deploy and scale web applications by uploading code, while AWS handles provisioning and load balancing?",
+      "options": {
+        "A": "AWS Elastic Beanstalk",
+        "B": "AWS Artifact",
+        "C": "Amazon Macie",
+        "D": "AWS Config"
+      },
+      "answer": "A",
+      "explanation": "Elastic Beanstalk automates deployment and scaling of applications.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 56,
+      "domain": 3,
+      "question": "Which service lets you run containers without managing the underlying servers?",
+      "options": {
+        "A": "Amazon EBS",
+        "B": "AWS Fargate",
+        "C": "AWS KMS",
+        "D": "Amazon Route 53"
+      },
+      "answer": "B",
+      "explanation": "AWS Fargate is serverless compute for containers.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 57,
+      "domain": 3,
+      "question": "Which service is used to build, train, and deploy machine learning models?",
+      "options": {
+        "A": "Amazon SQS",
+        "B": "AWS Shield",
+        "C": "Amazon SageMaker",
+        "D": "Amazon Route 53"
+      },
+      "answer": "C",
+      "explanation": "Amazon SageMaker is a managed machine learning service.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 58,
+      "domain": 3,
+      "question": "Which AWS offering uses physical devices to transfer large amounts of data into AWS?",
+      "options": {
+        "A": "Amazon CloudFront",
+        "B": "Amazon SNS",
+        "C": "AWS WAF",
+        "D": "AWS Snow Family"
+      },
+      "answer": "D",
+      "explanation": "The AWS Snow Family provides physical devices for offline data transfer.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 59,
+      "domain": 4,
+      "question": "Which TWO benefits can result from using consolidated billing in AWS Organizations? (Select TWO.)",
+      "options": {
+        "A": "A combined bill for the organization",
+        "B": "Potential eligibility for volume-based pricing benefits through aggregated usage",
+        "C": "Automatic removal of all charges for member accounts",
+        "D": "Automatic encryption of every resource in every account",
+        "E": "Automatic administrator access for the management account to all member-account data"
+      },
+      "answer": [
+        "A",
+        "B"
+      ],
+      "explanation": "Consolidated billing combines charges into one bill and can aggregate usage for volume-based pricing benefits. It does not make usage free or automatically grant access to member-account resources.",
+      "type": "multiple_response"
+    },
+    {
+      "id": 60,
+      "domain": 4,
+      "question": "A company wants discounted compute pricing in exchange for committing to a consistent amount of compute usage (measured in USD per hour) for a 1-year or 3-year term. Which pricing model should it consider?",
+      "options": {
+        "A": "On-Demand Instances",
+        "B": "Savings Plans",
+        "C": "AWS Free Tier trial only",
+        "D": "Data transfer in"
+      },
+      "answer": "B",
+      "explanation": "Savings Plans offer lower prices in exchange for a 1-year or 3-year commitment to a specified amount of eligible compute usage measured in USD per hour. Reserved Instances are a separate pricing option with their own eligibility and commitment conditions; they should not be conflated with Savings Plans.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 61,
+      "domain": 4,
+      "question": "Which EC2 purchasing option uses spare capacity at a large discount but can be interrupted by AWS?",
+      "options": {
+        "A": "Dedicated Hosts",
+        "B": "Reserved Instances",
+        "C": "Spot Instances",
+        "D": "On-Demand Capacity Reservations"
+      },
+      "answer": "C",
+      "explanation": "Spot Instances use unused capacity and can be reclaimed with short notice.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 62,
+      "domain": 4,
+      "question": "Which tool can estimate the cost of a planned AWS architecture before deploying it?",
+      "options": {
+        "A": "AWS CloudTrail",
+        "B": "Amazon Inspector",
+        "C": "AWS Config",
+        "D": "AWS Pricing Calculator"
+      },
+      "answer": "D",
+      "explanation": "The AWS Pricing Calculator estimates costs for planned usage.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 63,
+      "domain": 4,
+      "question": "Which tool lets you visualize, understand, and analyze your AWS costs and usage over time?",
+      "options": {
+        "A": "AWS Cost Explorer",
+        "B": "AWS Shield",
+        "C": "Amazon Route 53",
+        "D": "AWS KMS"
+      },
+      "answer": "A",
+      "explanation": "AWS Cost Explorer visualizes and analyzes historical spending.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 64,
+      "domain": 4,
+      "question": "Which service lets you set custom cost or usage thresholds and receive alerts when they are exceeded?",
+      "options": {
+        "A": "AWS Artifact",
+        "B": "AWS Budgets",
+        "C": "Amazon CloudFront",
+        "D": "AWS Fargate"
+      },
+      "answer": "B",
+      "explanation": "AWS Budgets tracks costs and usage and sends alerts against thresholds.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 65,
+      "domain": 4,
+      "question": "Which AWS tool inspects your environment and provides recommendations on cost optimization, performance, security, fault tolerance, and service limits?",
+      "options": {
+        "A": "AWS Artifact",
+        "B": "Amazon Macie",
+        "C": "AWS Trusted Advisor",
+        "D": "AWS Snowball"
+      },
+      "answer": "C",
+      "explanation": "AWS Trusted Advisor provides best-practice checks across these categories.",
+      "type": "multiple_choice"
+    },
+    {
+      "id": 66,
+      "domain": 1,
+      "type": "multiple_choice",
+      "question": "A company discovers that its cloud instances are consistently larger than their workloads require. Which cloud-economics practice can help reduce unnecessary spending?",
+      "options": {
+        "A": "Rightsizing",
+        "B": "Increasing data retention",
+        "C": "Deploying every workload in multiple Regions",
+        "D": "Using Dedicated Hosts for all workloads"
+      },
+      "answer": "A",
+      "explanation": "Rightsizing matches resource capacity to workload requirements, helping avoid paying for unused capacity."
+    },
+    {
+      "id": 67,
+      "domain": 1,
+      "type": "multiple_choice",
+      "question": "A company wants to move an application to AWS while making changes to its platform to take better advantage of cloud-native capabilities. Which migration strategy best describes this approach?",
+      "options": {
+        "A": "Retire",
+        "B": "Rehost",
+        "C": "Replatform",
+        "D": "Retain"
+      },
+      "answer": "C",
+      "explanation": "Replatforming makes selected optimisations during migration without completely redesigning the application. Rehosting moves with minimal changes; retiring removes an application; retaining keeps it where it is for now."
+    },
+    {
+      "id": 68,
+      "domain": 2,
+      "type": "multiple_response",
+      "question": "Which TWO statements describe common data-encryption practices in AWS? (Select TWO.)",
+      "options": {
+        "A": "Encryption at rest protects stored data",
+        "B": "Encryption in transit helps protect data moving across networks",
+        "C": "Encryption removes the need to manage access permissions",
+        "D": "AWS KMS automatically encrypts every customer resource without configuration",
+        "E": "Encryption guarantees that an authorised user cannot misuse data"
+      },
+      "answer": [
+        "A",
+        "B"
+      ],
+      "explanation": "Encryption at rest protects stored data, while encryption in transit protects data as it moves. Encryption complements rather than replaces access control and appropriate service configuration."
+    },
+    {
+      "id": 69,
+      "domain": 3,
+      "type": "multiple_choice",
+      "question": "A team wants to run and manage containerised applications using AWS orchestration services. Which pair consists of AWS container orchestration services?",
+      "options": {
+        "A": "Amazon ECS and Amazon EKS",
+        "B": "Amazon S3 and Amazon EBS",
+        "C": "Amazon RDS and Amazon DynamoDB",
+        "D": "Amazon SNS and Amazon SQS"
+      },
+      "answer": "A",
+      "explanation": "Amazon Elastic Container Service (ECS) and Amazon Elastic Kubernetes Service (EKS) are managed container orchestration services. Fargate can provide serverless compute capacity for containers used with supported orchestration options."
+    },
+    {
+      "id": 70,
+      "domain": 3,
+      "type": "multiple_choice",
+      "question": "An analyst needs to run SQL queries directly against data stored in Amazon S3 without first loading it into a data warehouse. Which service is designed for this use case?",
+      "options": {
+        "A": "Amazon Athena",
+        "B": "Amazon RDS",
+        "C": "Amazon ElastiCache",
+        "D": "Amazon Kinesis Data Streams"
+      },
+      "answer": "A",
+      "explanation": "Amazon Athena is an interactive query service that can analyse data in Amazon S3 using SQL. RDS is a relational database service, ElastiCache is an in-memory data store, and Kinesis Data Streams is for streaming data."
+    },
+    {
+      "id": 71,
+      "domain": 4,
+      "type": "multiple_choice",
+      "question": "A company needs help from AWS technical support with production workloads and wants access to 24/7 support from cloud-support engineers. Which resource should it evaluate?",
+      "options": {
+        "A": "AWS Support plans",
+        "B": "AWS Artifact",
+        "C": "AWS Pricing Calculator",
+        "D": "Amazon CloudFront"
+      },
+      "answer": "A",
+      "explanation": "AWS Support plans define the technical-support options available to customers. The appropriate plan depends on the required response times, support channels, and workload criticality; check the current plan comparison before choosing."
+    },
+    {
+      "id": 72,
+      "domain": 4,
+      "type": "multiple_choice",
+      "question": "A finance team wants to identify AWS costs by department across its accounts. Which practice can help organise cost reporting by business unit?",
+      "options": {
+        "A": "Applying cost-allocation tags to supported resources and activating the relevant cost-allocation tags",
+        "B": "Creating a separate Availability Zone for each department",
+        "C": "Enabling MFA on the root user",
+        "D": "Using CloudFront edge locations as department identifiers"
+      },
+      "answer": "A",
+      "explanation": "Cost-allocation tags can label supported resources for cost categorisation. The relevant user-defined cost-allocation tags must be activated for use in billing and cost-management tools."
+    }
+  ],
+  "version": "0.2",
+  "domain_question_counts": {
+    "1": 17,
+    "2": 21,
+    "3": 25,
+    "4": 9
+  },
+  "quality_note": "This revision corrects the identified classification, format, distractor, explanation, and coverage issues. Individual items should still be checked against the current AWS exam guide and service documentation as the syllabus and services can change."
+}
