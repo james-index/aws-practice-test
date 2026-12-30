@@ -404,11 +404,19 @@ if st.session_state.finished:
 
             st.write(q["question"])
 
-            st.markdown("**First submitted answer:**")
+            st.markdown(
+                "**Correct! Your answer was:**"
+                if original_correct
+                else "**Your first submitted answer:**"
+            )
             display_answer(
                 q,
                 st.session_state.answers.get(qid)
             )
+
+            if not original_correct:
+                st.markdown("**Correct answer:**")
+                display_correct_answer(q)
 
             st.markdown(
                 "**First attempt result:** "
@@ -418,9 +426,6 @@ if st.session_state.finished:
                     else "Incorrect or unanswered"
                 )
             )
-
-            st.markdown("**Correct answer:**")
-            display_correct_answer(q)
 
             if qid in st.session_state.retry_answers:
                 retry = st.session_state.retry_answers[qid]
@@ -582,18 +587,26 @@ if not answered:
 
 else:
 
-    # Display the original result.
+    # Display the original result. A correct first answer needs only one answer panel.
+    original_correct = is_correct(qid)
     st.markdown("**First attempt:**")
-    display_feedback(is_correct(qid))
+    display_feedback(original_correct)
 
-    st.markdown("**Your first submitted answer:**")
-    display_answer(
-        question,
-        st.session_state.answers.get(qid)
-    )
+    if original_correct:
+        st.markdown("**Correct! Your answer was:**")
+        display_answer(
+            question,
+            st.session_state.answers.get(qid)
+        )
+    else:
+        st.markdown("**Your first submitted answer:**")
+        display_answer(
+            question,
+            st.session_state.answers.get(qid)
+        )
 
-    st.markdown("**Correct answer:**")
-    display_correct_answer(question)
+        st.markdown("**Correct answer:**")
+        display_correct_answer(question)
 
     st.markdown("**Explanation**")
 
@@ -602,41 +615,42 @@ else:
         unsafe_allow_html=True,
     )
 
-    # Display the latest retry result, if one exists.
-    if qid in st.session_state.retry_answers:
+    # Retries are available only when the original answer was incorrect.
+    if not original_correct:
+        if qid in st.session_state.retry_answers:
+            st.markdown("---")
+            st.markdown("**Latest retry result:**")
+
+            retry_answer = st.session_state.retry_answers[qid]
+
+            display_feedback(
+                answer_is_correct(qid, retry_answer)
+            )
+
+            st.markdown("**Your latest checked answer:**")
+            display_answer(question, retry_answer)
+
         st.markdown("---")
-        st.markdown("**Latest retry result:**")
+        st.markdown("**You can change your selection and try again.**")
 
-        retry_answer = st.session_state.retry_answers[qid]
+        if st.button("Check revised answer", type="primary"):
 
-        display_feedback(
-            answer_is_correct(qid, retry_answer)
-        )
+            if not selected:
+                show_warning("Please select an answer first.")
 
-        st.markdown("**Your latest checked answer:**")
-        display_answer(question, retry_answer)
+            elif is_multiple and len(selected) != len(correct_answer):
+                show_warning(
+                    f"Please select exactly {len(correct_answer)} answers."
+                )
 
-    st.markdown("---")
-    st.markdown("**You can change your selection and try again.**")
+            else:
+                retry_answer = (
+                    sorted(selected) if is_multiple else selected
+                )
 
-    if st.button("Check revised answer", type="primary"):
-
-        if not selected:
-            show_warning("Please select an answer first.")
-
-        elif is_multiple and len(selected) != len(correct_answer):
-            show_warning(
-                f"Please select exactly {len(correct_answer)} answers."
-            )
-
-        else:
-            retry_answer = (
-                sorted(selected) if is_multiple else selected
-            )
-
-            # Store retry separately. Never overwrite the first answer.
-            st.session_state.retry_answers[qid] = retry_answer
-            st.rerun()
+                # Store retry separately. Never overwrite the first answer.
+                st.session_state.retry_answers[qid] = retry_answer
+                st.rerun()
 
 
 # ---------- Navigation ----------
